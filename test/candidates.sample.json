@@ -1,0 +1,6 @@
+[
+  { "company": "Test Cafe One", "email": "hello@cloudflare.com", "website": "https://cloudflare.com", "source": "Google Maps" },
+  { "company": "Junk Co", "email": "x@example.com", "website": "(none)" },
+  { "company": "Broken Co", "email": "not-an-email", "website": "" },
+  { "company": "No Mx Co", "email": "owner@thisdomaindoesnotexist987654.com", "website": "https://thisdomaindoesnotexist987654.com" }
+]

@@ -1,0 +1,6 @@
+.env
+secrets/
+node_modules/
+state/coverage.json
+state/_candidates.json
+*.log

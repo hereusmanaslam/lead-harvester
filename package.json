@@ -1,0 +1,20 @@
+{
+  "name": "lead-harvester",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily lead-harvesting engine — finds new, valid business prospect emails across niches & regions and appends them to the shared outreach Google Sheet (muunoob studios).",
+  "scripts": {
+    "doctor": "node bin/doctor.mjs",
+    "setup-sheet": "node bin/setup-sheet.mjs",
+    "next-cell": "node bin/next-cell.mjs",
+    "harvest": "node bin/harvest.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@googleapis/sheets": "^13.0.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
